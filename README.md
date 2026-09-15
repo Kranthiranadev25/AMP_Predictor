@@ -76,6 +76,9 @@ The key features that helped the model predict Antimicrobial Peptide sequences i
 
 The Antimicrobial Peptide predictor model is deployed using Streamlit. It can predict Antimicrobial Peptide sequences in real time.
 
+## Report
+https://drive.google.com/file/d/1A-a30tFZm4_iRC-VDFkjuO_bFk9MiQ74/view?usp=drive_link
+
 ## Author
 
 Kranthi
